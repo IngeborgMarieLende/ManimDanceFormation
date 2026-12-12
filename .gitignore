@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Rendered videos, images and text cache (Manim recreates these)
+media/
+
+# Editor / OS files
+.vscode/
+.DS_Store
